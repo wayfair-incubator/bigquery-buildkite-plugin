@@ -12,7 +12,7 @@ RUN adduser \
     --uid "${UID}" \
     "${USER}"
 
-RUN GO111MODULE=on go install mvdan.cc/sh/v3/cmd/shfmt@v3.14.1
+RUN GO111MODULE=on go install mvdan.cc/sh/v3/cmd/shfmt@v3.15.0
 
 FROM scratch
 
